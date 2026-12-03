@@ -1,103 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
+<body>
     <header>
         <nav class="navbar">
             <a href="#" class="logo">Welcome to My Portfolio</a>
+
             <ul class="nav-links">
-                <li><a href="#portfolio">PORTFOLIO</a></li>
-                <li><a href="#about">ABOUT</a></li>
-                <li><a href="#contact">CONTACT</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
+    <main>
+        <section class="hero">
+            <div class="image">
+                <img src="https://media.licdn.com/dms/image/v2/D4D03AQEM6ykdp-7HBg/profile-displayphoto-scale_400_400/B4DaBoR.8jGYAo-/0/1788455941132?e=1798070400&v=beta&t=B9Mro80I0vzrZgg9fx2WGKz2vxybgWEHa7I7tOKsUd0" alt="Portrait of Muhammad Huzaifa">
+            </div>
 
-    <section class="hero">
-        <div class="image"><img src="https://media.licdn.com/dms/image/v2/D4D03AQEM6ykdp-7HBg/profile-displayphoto-scale_400_400/B4DaBoR.8jGYAo-/0/1788455941132?e=1798070400&v=beta&t=B9Mro80I0vzrZgg9fx2WGKz2vxybgWEHa7I7tOKsUd0" alt="my image">
-        </div>
-        <h1>Muhammad Huzaifa</h1>
-        <div class="star-line"><span>★</span></div>
-        <p>Developer - Designer - Software Engineer - Artist</p>
-    </section>
+            <h1>Muhammad Huzaifa</h1>
+            <div class="star-line">
+                <span aria-hidden="true">★</span>
+            </div>
+            <p>Developer - Designer - Software Engineer - Artist</p>
+        </section>
 
-    <section class="section portfolio" id="portfolio">
-        <h2>PORTFOLIO</h2>
-        <div class="star-line dark"><span>★</span></div>
+        <section class="section portfolio" id="portfolio">
+            <h2>Portfolio</h2>
+            <div class="star-line dark">
+                <span aria-hidden="true">★</span>
+            </div>
 
-        <div class="portfolio-grid">
-            <div class="portfolio-card card-one"><span>🏡</span></div>
-            <div class="portfolio-card card-two"><span>🍔</span></div>
-            <div class="portfolio-card card-three"><span>🎪</span></div>
-            <div class="portfolio-card card-four"><span>📻</span></div>
-            <div class="portfolio-card card-five"><span>🔒</span></div>
-            <div class="portfolio-card card-six"><span>🚀</span></div>
-        </div>
-    </section>
+            <div class="portfolio-grid">
+                <div class="portfolio-card card-one"><span><img src="https://i.pinimg.com/1200x/e0/9c/4a/e09c4a7097110c36a647e3cf31f31cca.jpg" alt=""></span></div>
+                <div class="portfolio-card card-two"><span><img src="https://i.pinimg.com/736x/61/8d/45/618d457089cc17c8121f5d0a057d1d96.jpg" alt=""></span></div>
+                <div class="portfolio-card card-three"><span><img src="https://i.pinimg.com/736x/61/8d/45/618d457089cc17c8121f5d0a057d1d96.jpg" alt=""></span></div>
+                <div class="portfolio-card card-four"><span><img src="https://i.pinimg.com/736x/29/24/7f/29247f1ac113934e9285637796d0517f.jpg" alt=""></span></div>
+                <div class="portfolio-card card-five"><span><img src="https://i.pinimg.com/736x/3d/e5/5f/3de55ffb2ce795f2031bbcd81ad6222f.jpg" alt=""></span></div>
+                <div class="portfolio-card card-six"><span><img src="https://i.pinimg.com/736x/b2/e9/02/b2e9028c9e66ecf7650b29e295200fbd.jpg" alt=""></span></div>
+            </div>
+        </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <h2>ABOUT</h2>
-        <div class="star-line"><span>★</span></div>
-        <div class="about-text">
-            <p>Freelancer is a free bootstrap theme created by Start Bootstrap.
-            The download includes the complete source files including HTML,
-            CSS, and JavaScript.</p>
-            <p>You can create your own professional website with this simple
-            and clean portfolio design. Customize it according to your needs.</p>
-        </div>
-        <a href="#" class="download-btn">↓ &nbsp; Free Download!</a>
-    </section>
+        <section class="about" id="about">
+            <h2>About</h2>
+            <div class="star-line">
+                <span aria-hidden="true">★</span>
+            </div>
 
+            <div class="about-text">
+                <p>
+                    Freelancer is a free Bootstrap theme created by Start Bootstrap.
+                    The download includes the complete source files including HTML,
+                    CSS, and JavaScript.
+                </p>
 
+                <p>
+                    You can create your own professional website with this simple
+                    and clean portfolio design. Customize it according to your needs.
+                </p>
+            </div>
 
+            <a href="#" class="download-btn">↓&nbsp; Free Download!</a>
+        </section>
 
-    <section class="section contact" id="contact">
-        <h2>CONTACT ME</h2>
-        <div class="star-line dark"><span>★</span></div>
+        <section class="section contact" id="contact">
+            <h2>Contact Me</h2>
+            <div class="star-line dark">
+                <span aria-hidden="true">★</span>
+            </div>
 
-        <form>
-            <input type="text" placeholder="Full name">
-            <input type="email" placeholder="Email address">
-            <input type="tel" placeholder="Phone number">
-            <textarea rows="5" placeholder="Message"></textarea>
-            <button type="submit">Send</button>
-        </form>
-    </section>
+            <form>
+                <input type="text" name="name" placeholder="Full name" required>
+                <input type="email" name="email" placeholder="Email address" required>
+                <input type="tel" name="phone" placeholder="Phone number">
+                <textarea name="message" rows="5" placeholder="Message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
 
-
-    
     <footer>
         <div class="footer-content">
             <div class="footer-box">
-                <h3>LOCATION</h3>
-                <p>Hyderabad Memon Society Main Qasimabad<br>Ofiice Location Near Darul Madina School</p>
+                <h3>Location</h3>
+                <p>
+                    Hyderabad Memon Society, Main Qasimabad<br>
+                    Office location near Darul Madina School
+                </p>
             </div>
 
             <div class="footer-box">
-                <h3>AROUND THE WEB</h3>
+                <h3>Around the Web</h3>
                 <div class="social-links">
-                    <a href="#">f</a>
-                    <a href="#">X</a>
-                    <a href="#">in</a>
-                    <a href="#">◎</a>
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="X">X</a>
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="Instagram">◎</a>
                 </div>
             </div>
 
             <div class="footer-box">
-                <h3>ABOUT FREELANCER</h3>
+                <h3>About Freelancer</h3>
                 <p>I am a passionate developer with experience in creating engaging web experiences.</p>
             </div>
         </div>
-        <div class="copyright">Copyright © A TO Z SOLUTIONS 2026</div>
-    </footer>
 
+        <div class="copyright">Copyright © A TO Z Solutions 2026</div>
+    </footer>
 </body>
+
 </html>
