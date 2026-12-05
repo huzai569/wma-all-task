@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Playground</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2>CSS Playground</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#flexbox">Flexbox</a></li>
+                <li><a href="#pseudo">Pseudo Classes</a></li>
+                <li><a href="#hover">Hover Effects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Master Flexbox & CSS</h1>
+
+        <p>
+            Learn CSS Flexbox, Pseudo Classes and Pseudo Elements
+            with practical examples and interactive hover effects.
+        </p>
+
+        <a href="#flexbox" class="hero-btn">Explore Examples</a>
+    </section>
+
+    <section class="section" id="flexbox">
+
+        <h2>CSS Flexbox</h2>
+        <p class="subtitle">
+            Hover over the cards and explore their behavior.
+        </p>
+
+        <div class="card-container">
+
+            <div class="card">
+                <div class="emoji">📦</div>
+                <h3>Flex Container</h3>
+                <p>
+                    Learn how display flex arranges child elements
+                    in a row.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🎯</div>
+                <h3>Alignment</h3>
+                <p>
+                    Control elements using justify-content
+                    and align-items.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">📐</div>
+                <h3>Flex Wrap</h3>
+                <p>
+                    Understand how items move to the next row
+                    automatically.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section class="section pseudo-section" id="pseudo">
+
+        <h2>Pseudo Classes</h2>
+        <p class="subtitle">
+            Different CSS selectors targeting element states and positions.
+        </p>
+
+        <div class="pseudo-container">
+
+            <div class="pseudo-box">First Child</div>
+            <div class="pseudo-box">Second Child</div>
+            <div class="pseudo-box">Nth Child</div>
+            <div class="pseudo-box">Last Child</div>
+
+        </div>
+    </section>
+
+
+    <section class="section" id="hover">
+
+        <h2>Creative Hover Effects</h2>
+        <p class="subtitle">
+            Move your mouse over each element.
+        </p>
+
+        <div class="hover-container">
+
+            <button class="hover-btn btn-one">Hover Me 01</button>
+
+            <button class="hover-btn btn-two">Hover Me 02</button>
+
+            <button class="hover-btn btn-three">Hover Me 03</button>
+
+        </div>
+    </section>
+
+    <section class="section">
+
+        <h2>Pseudo Element Tooltip</h2>
+        <p class="subtitle">
+            Created completely using CSS ::after.
+        </p>
+
+        <div class="tooltip-container">
+            <button class="tooltip">Hover Here</button>
+        </div>
+
+    </section>
+
+  
+    <section class="section focus-section">
+
+        <h2>Focus Pseudo Class</h2>
+        <p class="subtitle">
+            Click inside the input fields to see the effect.
+        </p>
+
+        <div class="input-container">
+
+            <input type="text" placeholder="Enter your name">
+
+            <input type="email" placeholder="Enter your email">
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Created with HTML & CSS | CSS Playground Developer A TO Z SOLUTIONS</p>
+    </footer>
+
+</body>
+</html>
